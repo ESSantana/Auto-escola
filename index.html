@@ -11,25 +11,25 @@
   <meta property="og:description" content="Primeira habilitação categorias A, B, AB, adição e renovação em Goiânia." />
   <meta property="og:type" content="website" />
 
-  <!-- Favicon simples com o T da Tecnitran -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='18' y='18' width='64' height='64' rx='6' transform='rotate(45 50 50)' fill='%23d1d5db' stroke='%23162d47' stroke-width='6'/><text x='50%' y='62%' font-size='44' text-anchor='middle' fill='%23000000' font-family='Arial' font-weight='bold'>T</text></svg>" />
+  <!-- Favicon em formato de placa de advertência com o T da Tecnitran -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='18' y='18' width='64' height='64' rx='6' transform='rotate(45 50 50)' fill='%23f2b705' stroke='%231c1f24' stroke-width='6'/><text x='50%' y='62%' font-size='44' text-anchor='middle' fill='%231c1f24' font-family='Arial' font-weight='bold'>T</text></svg>" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
     :root {
       --azul: #162d47;
-      --azul-escuro: #0f2033;
-      --cinza-prata: #d1d5db;
+      --asfalto: #1c1f24;
+      --amarelo: #f2b705;
+      --amarelo-hover: #d9a204;
       --fundo: #f4f5f7;
       --branco: #ffffff;
       --texto: #1f2937;
       --texto-suave: #4b5563;
       --borda: #d9dde3;
       --verde: #1e8e46;
-      --amarelo: #eab308;
       --vermelho: #dc2626;
     }
 
@@ -48,15 +48,50 @@
       margin: 0 auto;
     }
 
-    /* Barra fina superior com as cores do semáforo da logo */
-    .faixa-topo {
+    /* Faixa fina com as cores do semáforo */
+    .faixa-semaforo {
       height: 4px;
       background: linear-gradient(90deg, var(--vermelho) 0 33.3%, var(--amarelo) 33.3% 66.6%, var(--verde) 66.6% 100%);
     }
 
+    /* Linha de pista (asfalto com tracejado amarelo) */
+    .faixa-pista {
+      height: 16px;
+      background-color: var(--asfalto);
+      display: flex;
+      align-items: center;
+    }
+
+    .faixa-pista::after {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--amarelo) 0px,
+        var(--amarelo) 24px,
+        transparent 24px,
+        transparent 44px
+      );
+    }
+
+    /* Faixa de pedestre (zebrada) discreta */
+    .faixa-pedestre {
+      height: 8px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--branco) 0px,
+        var(--branco) 18px,
+        var(--asfalto) 18px,
+        var(--asfalto) 36px
+      );
+      opacity: 0.9;
+    }
+
     header {
       background: var(--azul);
-      border-bottom: 1px solid var(--azul-escuro);
+      border-bottom: 3px solid var(--amarelo);
     }
 
     .topo {
@@ -92,7 +127,7 @@
 
     .marca-texto span {
       font-size: 0.78rem;
-      color: var(--cinza-prata);
+      color: #d1d5db;
     }
 
     .menu {
@@ -110,8 +145,7 @@
     }
 
     .menu a:hover {
-      color: #fff;
-      text-decoration: underline;
+      color: var(--amarelo);
     }
 
     .btn-insta-topo {
@@ -127,12 +161,13 @@
     }
 
     .btn-insta-topo:hover {
-      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--amarelo);
+      color: var(--amarelo) !important;
     }
 
     /* Banner principal */
     .abertura {
-      background: var(--azul-escuro);
+      background: var(--asfalto);
       color: #fff;
       padding: 56px 0;
     }
@@ -142,6 +177,24 @@
       grid-template-columns: 1.25fr 0.75fr;
       gap: 32px;
       align-items: center;
+    }
+
+    /* Etiqueta em formato de placa de advertência */
+    .placa-aviso {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--amarelo);
+      color: var(--asfalto);
+      font-weight: 800;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 5px 12px;
+      border: 2px solid var(--asfalto);
+      outline: 2px solid var(--amarelo);
+      border-radius: 2px;
+      margin-bottom: 18px;
     }
 
     .abertura h1 {
@@ -176,19 +229,19 @@
       text-align: center;
     }
 
+    .btn-amarelo {
+      background: var(--amarelo);
+      color: var(--asfalto);
+    }
+
+    .btn-amarelo:hover { background: var(--amarelo-hover); }
+
     .btn-verde {
       background: var(--verde);
       color: #fff;
     }
 
     .btn-verde:hover { background: #187539; }
-
-    .btn-claro {
-      background: var(--branco);
-      color: var(--azul);
-    }
-
-    .btn-claro:hover { background: #e5e7eb; }
 
     .btn-insta {
       background: var(--azul);
@@ -198,12 +251,12 @@
       gap: 8px;
     }
 
-    .btn-insta:hover { background: var(--azul-escuro); }
+    .btn-insta:hover { background: #0f2033; }
 
     .caixa-logo {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 16px;
+      background: var(--azul);
+      border: 2px solid var(--amarelo);
+      padding: 18px;
       border-radius: 4px;
       text-align: center;
     }
@@ -229,7 +282,7 @@
 
     .cabecalho-secao {
       margin-bottom: 28px;
-      border-left: 4px solid var(--azul);
+      border-left: 5px solid var(--amarelo);
       padding-left: 14px;
     }
 
@@ -253,6 +306,7 @@
     .cartao-servico {
       background: var(--branco);
       border: 1px solid var(--borda);
+      border-top: 4px solid var(--asfalto);
       border-radius: 4px;
       padding: 20px;
       display: flex;
@@ -260,13 +314,34 @@
       justify-content: space-between;
     }
 
+    .topo-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
     .categoria-label {
       font-size: 0.78rem;
-      font-weight: 700;
+      font-weight: 800;
       text-transform: uppercase;
+      background: var(--amarelo);
+      color: var(--asfalto);
+      padding: 3px 8px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+    .icone-transito {
+      width: 34px;
+      height: 34px;
+      background: var(--fundo);
+      border: 1px solid var(--borda);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       color: var(--azul);
-      margin-bottom: 6px;
-      display: block;
     }
 
     .cartao-servico h3 {
@@ -282,7 +357,7 @@
     }
 
     .valor {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 700;
       color: var(--azul);
       margin-bottom: 12px;
@@ -326,7 +401,7 @@
       padding: 10px 14px;
       font-size: 0.88rem;
       color: var(--texto);
-      border-top: 1px solid var(--borda);
+      border-top: 2px solid var(--amarelo);
     }
 
     /* Contato */
@@ -339,9 +414,30 @@
     .bloco-contato {
       background: var(--branco);
       border: 1px solid var(--borda);
+      border-top: 4px solid var(--azul);
       border-radius: 4px;
       padding: 24px;
     }
+
+    .semaforo-mini {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--asfalto);
+      padding: 5px 8px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .luz {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .luz.r { background: var(--vermelho); }
+    .luz.y { background: var(--amarelo); }
+    .luz.g { background: var(--verde); }
 
     .dado {
       margin-bottom: 14px;
@@ -384,18 +480,18 @@
 
     input:focus, select:focus, textarea:focus {
       outline: none;
-      border-color: var(--azul);
+      border-color: var(--asfalto);
     }
 
     footer {
-      background: var(--azul);
+      background: var(--asfalto);
       color: #d1d5db;
       padding: 22px 0;
       font-size: 0.86rem;
       text-align: center;
     }
 
-    /* Botão fixo WhatsApp simples */
+    /* Botão fixo WhatsApp */
     .whats-fixo {
       position: fixed;
       right: 18px;
@@ -428,14 +524,16 @@
       nome: "Auto Escola Tecnitran",
       subtitulo: "Centro de Formação de Condutores",
       cidade: "Goiânia - GO",
+      etiqueta: "Matrículas Abertas • CNH em Goiânia",
       tituloPrincipal: "Primeira habilitação e serviços de CNH em Goiânia",
       textoPrincipal: "Aulas práticas com instrutores credenciados, veículos equipados e acompanhamento em todas as etapas do processo junto ao Detran.",
 
       // LOGO EDITÁVEL (coloque o arquivo na mesma pasta do index.html ou use um link)
       logo: "autoescola.jpeg",
 
-      // CORES
+      // PALETA (cores de auto escola + identidade da Tecnitran)
       corAzul: "#162d47",
+      corAmarelo: "#f2b705",
 
       // CONTATO E INSTAGRAM
       whatsappNumero: "5562999999999",
@@ -452,28 +550,32 @@
         { arquivo: "sala.jpg", legenda: "Sala de aula teórica" }
       ],
 
-      // CATEGORIAS E SERVIÇOS
+      // CATEGORIAS E SERVIÇOS (ícones: "moto", "carro", "combo", "placa")
       servicos: [
         {
           categoria: "Categoria A",
+          icone: "moto",
           titulo: "Habilitação Moto",
           descricao: "Aulas práticas de moto com foco no percurso e nos exames do Detran.",
           preco: "Consulte valores"
         },
         {
           categoria: "Categoria B",
+          icone: "carro",
           titulo: "Habilitação Carro",
           descricao: "Treinamento urbano e baliza com acompanhamento passo a passo.",
           preco: "Consulte valores"
         },
         {
           categoria: "Categoria AB",
+          icone: "combo",
           titulo: "Carro + Moto",
           descricao: "Faça as duas categorias no mesmo processo com condição facilitada.",
           preco: "Consulte valores"
         },
         {
           categoria: "Outros serviços",
+          icone: "placa",
           titulo: "Adição e Renovação",
           descricao: "Adição de categoria, renovação de CNH e aulas extras para habilitados.",
           preco: "Consulte valores"
@@ -482,7 +584,7 @@
     };
   </script>
 
-  <div class="faixa-topo"></div>
+  <div class="faixa-semaforo"></div>
 
   <header>
     <div class="container topo">
@@ -509,11 +611,12 @@
   <main id="inicio" class="abertura">
     <div class="container abertura-grid">
       <div>
+        <span class="placa-aviso" id="etiqueta-principal"></span>
         <h1 id="titulo-principal"></h1>
         <p id="texto-principal"></p>
         <div class="acoes">
-          <a href="#contato" class="btn btn-verde">Falar pelo WhatsApp</a>
-          <a href="#servicos" class="btn btn-claro">Ver categorias</a>
+          <a href="#contato" class="btn btn-amarelo">Falar pelo WhatsApp</a>
+          <a href="#servicos" class="btn btn-verde">Ver categorias</a>
         </div>
       </div>
 
@@ -522,6 +625,8 @@
       </div>
     </div>
   </main>
+
+  <div class="faixa-pista" aria-hidden="true"></div>
 
   <section id="servicos">
     <div class="container">
@@ -552,6 +657,12 @@
 
       <div class="grade-contato">
         <div class="bloco-contato">
+          <div class="semaforo-mini" aria-hidden="true">
+            <span class="luz r"></span>
+            <span class="luz y"></span>
+            <span class="luz g"></span>
+          </div>
+
           <div class="dado"><strong>Endereço</strong><span id="info-endereco"></span></div>
           <div class="dado"><strong>Telefone / WhatsApp</strong><span id="info-telefone"></span></div>
           <div class="dado"><strong>Horário de atendimento</strong><span id="info-horario"></span></div>
@@ -586,12 +697,14 @@
               <label for="mensagem">Mensagem (opcional)</label>
               <textarea id="mensagem" rows="3" placeholder="Ex.: gostaria de saber o horário das aulas"></textarea>
             </div>
-            <button type="submit" class="btn btn-verde">Enviar mensagem no WhatsApp</button>
+            <button type="submit" class="btn btn-amarelo">Enviar mensagem no WhatsApp</button>
           </form>
         </div>
       </div>
     </div>
   </section>
+
+  <div class="faixa-pedestre" aria-hidden="true"></div>
 
   <footer>
     <div class="container">
@@ -603,13 +716,23 @@
 
   <script>
     document.documentElement.style.setProperty("--azul", CONFIG_SITE.corAzul);
+    document.documentElement.style.setProperty("--amarelo", CONFIG_SITE.corAmarelo);
     document.title = `${CONFIG_SITE.nome} | ${CONFIG_SITE.cidade}`;
+
+    // Ícones SVG simples de trânsito
+    const ICONES = {
+      moto: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h3l2 5"/><path d="M5.5 17.5L10 10h5l2.5 7.5"/><path d="M9 10L7 7"/></svg>`,
+      carro: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7L5 12v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M5 12h14"/></svg>`,
+      combo: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 12h10"/><path d="M12 7v10"/></svg>`,
+      placa: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L22 12L12 22L2 12Z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`
+    };
 
     // Logo e cabeçalho
     document.getElementById("logo-topo").src = CONFIG_SITE.logo;
     document.getElementById("logo-destaque").src = CONFIG_SITE.logo;
     document.getElementById("nome-topo").textContent = CONFIG_SITE.nome;
     document.getElementById("subtitulo-topo").textContent = CONFIG_SITE.subtitulo;
+    document.getElementById("etiqueta-principal").textContent = CONFIG_SITE.etiqueta;
     document.getElementById("titulo-principal").textContent = CONFIG_SITE.tituloPrincipal;
     document.getElementById("texto-principal").textContent = CONFIG_SITE.textoPrincipal;
 
@@ -620,19 +743,22 @@
       listaServicos.innerHTML += `
         <article class="cartao-servico">
           <div>
-            <span class="categoria-label">${item.categoria}</span>
+            <div class="topo-card">
+              <span class="categoria-label">${item.categoria}</span>
+              <span class="icone-transito" aria-hidden="true">${ICONES[item.icone] || ICONES.placa}</span>
+            </div>
             <h3>${item.titulo}</h3>
             <p>${item.descricao}</p>
           </div>
           <div>
             <div class="valor">${item.preco}</div>
-            <a href="${link}" target="_blank" rel="noopener" class="btn btn-verde" style="width:100%;">Consultar no WhatsApp</a>
+            <a href="${link}" target="_blank" rel="noopener" class="btn btn-amarelo" style="width:100%;">Consultar no WhatsApp</a>
           </div>
         </article>
       `;
     });
 
-    // Imagens editáveis com aviso limpo caso o arquivo ainda não exista na pasta
+    // Imagens editáveis
     const listaFotos = document.getElementById("lista-fotos");
     CONFIG_SITE.imagens.forEach(foto => {
       listaFotos.innerHTML += `
