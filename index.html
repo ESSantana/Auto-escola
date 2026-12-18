@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Auto Escola Tecnitran | CNH em Goiânia - GO</title>
-  <meta name="description" content="Auto Escola Tecnitran em Goiânia - GO. Primeira habilitação, categorias A, B, AB, adição e renovação com aulas práticas de qualidade." />
+  <meta name="description" content="Centro de Formação de Condutores Tecnitran em Goiânia - GO. Primeira habilitação, categorias A, B, AB, adição e renovação." />
 
   <!-- Open Graph (prévia ao compartilhar link no WhatsApp/Instagram) -->
-  <meta property="og:title" content="Auto Escola Tecnitran | Tire sua CNH em Goiânia" />
+  <meta property="og:title" content="CFC Tecnitran | Tire sua CNH em Goiânia" />
   <meta property="og:description" content="Categorias A, B, AB, adição e renovação com parcelamento facilitado." />
   <meta property="og:type" content="website" />
 
-  <!-- Favicon embutido com a inicial T -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2a5c'/><text x='50%' y='58%' font-size='55' text-anchor='middle' fill='%23f5b301' font-family='Arial' font-weight='bold'>T</text></svg>" />
+  <!-- Favicon embutido (placa losango metálica com T preto) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='18' y='18' width='64' height='64' rx='10' transform='rotate(45 50 50)' fill='%23d1d5db' stroke='%23162d47' stroke-width='6'/><text x='50%' y='62%' font-size='46' text-anchor='middle' fill='%23000000' font-family='Arial' font-weight='bold'>T</text></svg>" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,12 +20,17 @@
 
   <style>
     :root {
-      --cor-primaria: #0f2a5c;
+      --cor-primaria: #162d47;
+      --cor-primaria-clara: #1f3d5f;
+      --cor-prata: #cbd5e1;
+      --cor-prata-escura: #64748b;
       --cor-destaque: #f5b301;
-      --cor-fundo: #f6f8fc;
+      --cor-verde: #22c55e;
+      --cor-vermelho: #ef4444;
+      --cor-fundo: #f1f5f9;
       --cor-card: #ffffff;
-      --cor-texto: #1e293b;
-      --cor-texto-suave: #64748b;
+      --cor-texto: #0f172a;
+      --cor-texto-suave: #475569;
       --borda: #e2e8f0;
     }
 
@@ -41,50 +46,74 @@
 
     .container { width: min(1120px, 92%); margin: 0 auto; }
 
+    /* Barra fina no topo inspirada no semáforo da logo */
+    .barra-semaforo {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--cor-vermelho) 0%, var(--cor-vermelho) 33.3%, var(--cor-destaque) 33.3%, var(--cor-destaque) 66.6%, var(--cor-verde) 66.6%, var(--cor-verde) 100%);
+    }
+
     header {
       background: var(--cor-primaria);
       color: #fff;
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+      box-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
     }
 
     .nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 16px 0;
+      padding: 14px 0;
       gap: 16px;
     }
 
     .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
       font-size: 1.25rem;
       font-weight: 800;
-      letter-spacing: -0.02em;
+      letter-spacing: 0.02em;
       color: #fff;
       text-decoration: none;
     }
 
-    .logo span { color: var(--cor-destaque); }
-
-    nav ul { display: flex; list-style: none; gap: 20px; flex-wrap: wrap; }
-    nav a { color: #e2e8f0; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
-    nav a:hover { color: var(--cor-destaque); }
-
-    .hero {
-      background: linear-gradient(135deg, var(--cor-primaria) 0%, #163b7a 100%);
-      color: #fff;
-      padding: 72px 0;
+    .logo-img {
+      height: 42px;
+      width: auto;
+      border-radius: 6px;
+      object-fit: contain;
     }
 
-    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
+    .logo span {
+      background: linear-gradient(180deg, #ffffff 0%, #94a3b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav ul { display: flex; list-style: none; gap: 22px; flex-wrap: wrap; }
+    nav a { color: #cbd5e1; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
+    nav a:hover { color: #fff; }
+
+    .hero {
+      background: radial-gradient(circle at top right, #23456b 0%, var(--cor-primaria) 60%, #0d1c2e 100%);
+      color: #fff;
+      padding: 76px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
 
     .badge {
-      display: inline-block;
-      background: rgba(245, 179, 1, 0.18);
-      color: var(--cor-destaque);
-      border: 1px solid rgba(245, 179, 1, 0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      border: 1px solid rgba(203, 213, 225, 0.35);
       padding: 6px 14px;
       border-radius: 999px;
       font-size: 0.85rem;
@@ -92,8 +121,18 @@
       margin-bottom: 16px;
     }
 
+    .semaforo-dots {
+      display: inline-flex;
+      gap: 4px;
+    }
+
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .dot.r { background: var(--cor-vermelho); }
+    .dot.y { background: var(--cor-destaque); }
+    .dot.g { background: var(--cor-verde); }
+
     .hero h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 16px; }
-    .hero p { color: #dbeafe; font-size: 1.05rem; margin-bottom: 24px; max-width: 560px; }
+    .hero p { color: #cbd5e1; font-size: 1.05rem; margin-bottom: 24px; max-width: 560px; }
 
     .botoes { display: flex; gap: 12px; flex-wrap: wrap; }
 
@@ -110,19 +149,38 @@
     }
 
     .btn:hover { transform: translateY(-2px); opacity: 0.95; }
-    .btn-destaque { background: var(--cor-destaque); color: #111827; }
-    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.4); }
+    .btn-prata {
+      background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
+      color: var(--cor-primaria);
+    }
+    .btn-destaque { background: var(--cor-verde); color: #fff; }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(203, 213, 225, 0.45); }
 
     .hero-card {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: 16px;
-      padding: 24px;
-      backdrop-filter: blur(6px);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(203, 213, 225, 0.2);
+      border-radius: 18px;
+      padding: 26px;
+      backdrop-filter: blur(8px);
+      text-align: center;
     }
 
-    .hero-card h3 { margin-bottom: 12px; color: var(--cor-destaque); }
-    .hero-lista { list-style: none; display: grid; gap: 10px; font-size: 0.95rem; }
+    .hero-card img {
+      max-width: 100%;
+      height: auto;
+      max-height: 190px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+
+    .hero-lista {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.95rem;
+      text-align: left;
+      color: #e2e8f0;
+    }
 
     section { padding: 64px 0; }
     .titulo-secao { text-align: center; margin-bottom: 36px; }
@@ -134,12 +192,13 @@
     .card {
       background: var(--cor-card);
       border: 1px solid var(--borda);
+      border-top: 4px solid var(--cor-primaria);
       border-radius: 16px;
       padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 4px 16px rgba(15, 42, 92, 0.05);
+      box-shadow: 0 4px 16px rgba(22, 45, 71, 0.06);
     }
 
     .card-tag {
@@ -148,19 +207,25 @@
       font-weight: 700;
       text-transform: uppercase;
       color: var(--cor-primaria);
-      background: #e0e7ff;
+      background: #e2e8f0;
       padding: 4px 10px;
       border-radius: 6px;
       margin-bottom: 12px;
       width: fit-content;
     }
 
-    .card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .card h3 { font-size: 1.25rem; margin-bottom: 8px; color: var(--cor-primaria); }
     .card p { color: var(--cor-texto-suave); font-size: 0.95rem; margin-bottom: 16px; }
-    .preco { font-size: 1.4rem; font-weight: 800; color: var(--cor-primaria); margin-bottom: 14px; }
+    .preco { font-size: 1.35rem; font-weight: 800; color: var(--cor-primaria); margin-bottom: 14px; }
 
     .secao-branca { background: #fff; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
-    .diferencial { padding: 20px; border-radius: 14px; background: var(--cor-fundo); border: 1px solid var(--borda); }
+    .diferencial {
+      padding: 22px;
+      border-radius: 14px;
+      background: var(--cor-fundo);
+      border: 1px solid var(--borda);
+      border-left: 4px solid var(--cor-primaria);
+    }
     .diferencial h4 { color: var(--cor-primaria); margin-bottom: 6px; font-size: 1.05rem; }
 
     .contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -184,7 +249,7 @@
       position: fixed;
       right: 20px;
       bottom: 20px;
-      background: #22c55e;
+      background: var(--cor-verde);
       color: #fff;
       padding: 14px 18px;
       border-radius: 999px;
@@ -209,14 +274,18 @@
        ================================================== -->
   <script>
     const CONFIG_SITE = {
-      nome: "Auto Escola",
-      nomeDestaque: "Tecnitran",
+      nome: "CFC",
+      nomeDestaque: "TECNITRAN",
+      subtituloLogo: "Centro de Formação de Condutores",
       cidade: "Goiânia - GO",
       slogan: "Sua primeira habilitação em Goiânia com aulas práticas de verdade, frota moderna e instrutores pacientes.",
       badge: "Matrículas Abertas • Goiânia - GO",
 
-      // Cores do tema (troque aqui se a fachada/logo usar outras cores)
-      corPrimaria: "#0f2a5c",
+      // Nome do arquivo da logo na mesma pasta do index.html no GitHub
+      imagemLogo: "autoescola.jpeg",
+
+      // Paleta oficial da logo Tecnitran
+      corPrimaria: "#162d47",
       corDestaque: "#f5b301",
 
       // Contato (substitua pelos dados oficiais da Tecnitran)
@@ -277,9 +346,14 @@
     };
   </script>
 
+  <div class="barra-semaforo"></div>
+
   <header>
     <div class="container nav">
-      <a href="#inicio" class="logo" id="logo-texto"></a>
+      <a href="#inicio" class="logo" id="logo-link">
+        <img id="header-logo-img" class="logo-img" alt="Logo Tecnitran" onerror="this.style.display='none'" />
+        <span id="logo-texto"></span>
+      </a>
       <nav>
         <ul>
           <li><a href="#inicio">Início</a></li>
@@ -294,17 +368,20 @@
   <main id="inicio" class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="badge" id="hero-badge"></span>
+        <span class="badge">
+          <span class="semaforo-dots"><i class="dot r"></i><i class="dot y"></i><i class="dot g"></i></span>
+          <span id="hero-badge"></span>
+        </span>
         <h1 id="hero-titulo"></h1>
         <p id="hero-slogan"></p>
         <div class="botoes">
-          <a href="#contato" class="btn btn-destaque">Quero me matricular</a>
+          <a href="#contato" class="btn btn-prata">Quero me matricular</a>
           <a href="#servicos" class="btn btn-outline">Ver categorias e valores</a>
         </div>
       </div>
 
       <aside class="hero-card">
-        <h3>Por que escolher a Tecnitran?</h3>
+        <img id="hero-logo-img" alt="Auto Escola Tecnitran" onerror="this.style.display='none'" />
         <ul class="hero-lista" id="hero-destaques"></ul>
       </aside>
     </div>
@@ -374,9 +451,11 @@
     document.documentElement.style.setProperty("--cor-destaque", CONFIG_SITE.corDestaque);
 
     document.title = `${CONFIG_SITE.nome} ${CONFIG_SITE.nomeDestaque} | ${CONFIG_SITE.cidade}`;
-    document.getElementById("logo-texto").innerHTML = `${CONFIG_SITE.nome} <span>${CONFIG_SITE.nomeDestaque}</span>`;
+    document.getElementById("logo-texto").textContent = `${CONFIG_SITE.nome} ${CONFIG_SITE.nomeDestaque}`;
+    document.getElementById("header-logo-img").src = CONFIG_SITE.imagemLogo;
+    document.getElementById("hero-logo-img").src = CONFIG_SITE.imagemLogo;
     document.getElementById("hero-badge").textContent = CONFIG_SITE.badge;
-    document.getElementById("hero-titulo").textContent = `Tire sua CNH na ${CONFIG_SITE.nome} ${CONFIG_SITE.nomeDestaque}`;
+    document.getElementById("hero-titulo").textContent = `${CONFIG_SITE.subtituloLogo} ${CONFIG_SITE.nomeDestaque}`;
     document.getElementById("hero-slogan").textContent = CONFIG_SITE.slogan;
 
     const heroDestaques = document.getElementById("hero-destaques");
