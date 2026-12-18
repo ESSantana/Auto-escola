@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Auto Escola Líder | CNH em Iporá - GO</title>
-  <meta name="description" content="Sua primeira habilitação com aulas práticas de verdade, frota moderna e instrutores pacientes." />
+  <title>Auto Escola Tecnitran | CNH em Goiânia - GO</title>
+  <meta name="description" content="Auto Escola Tecnitran em Goiânia - GO. Primeira habilitação, categorias A, B, AB, adição e renovação com aulas práticas de qualidade." />
 
   <!-- Open Graph (prévia ao compartilhar link no WhatsApp/Instagram) -->
-  <meta property="og:title" content="Auto Escola Líder | Tire sua CNH" />
+  <meta property="og:title" content="Auto Escola Tecnitran | Tire sua CNH em Goiânia" />
   <meta property="og:description" content="Categorias A, B, AB, adição e renovação com parcelamento facilitado." />
   <meta property="og:type" content="website" />
 
-  <!-- Favicon embutido (não precisa de arquivo extra) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2a5c'/><text x='50%' y='58%' font-size='55' text-anchor='middle' fill='%23f5b301' font-family='Arial' font-weight='bold'>L</text></svg>" />
+  <!-- Favicon embutido com a inicial T -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2a5c'/><text x='50%' y='58%' font-size='55' text-anchor='middle' fill='%23f5b301' font-family='Arial' font-weight='bold'>T</text></svg>" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -210,19 +210,21 @@
   <script>
     const CONFIG_SITE = {
       nome: "Auto Escola",
-      nomeDestaque: "Líder",
-      cidade: "Iporá - GO",
-      slogan: "Sua primeira habilitação com aulas práticas de verdade, frota moderna e instrutores pacientes.",
-      badge: "Matrículas Abertas • Parcelamento Facilitado",
+      nomeDestaque: "Tecnitran",
+      cidade: "Goiânia - GO",
+      slogan: "Sua primeira habilitação em Goiânia com aulas práticas de verdade, frota moderna e instrutores pacientes.",
+      badge: "Matrículas Abertas • Goiânia - GO",
 
+      // Cores do tema (troque aqui se a fachada/logo usar outras cores)
       corPrimaria: "#0f2a5c",
       corDestaque: "#f5b301",
 
-      whatsappNumero: "5564999999999",
-      telefoneTexto: "(64) 99999-9999",
-      endereco: "Av. Principal, nº 100 - Centro, Iporá - GO",
+      // Contato (substitua pelos dados oficiais da Tecnitran)
+      whatsappNumero: "5562999999999",
+      telefoneTexto: "(62) 99999-9999",
+      endereco: "Goiânia - GO (adicione rua, número e bairro)",
       horario: "Segunda a Sexta: 08h às 18h | Sábado: 08h às 12h",
-      instagram: "@autoescolaliderofc",
+      instagram: "@autoescolatecnitran",
 
       destaquesHero: [
         "Instrutores credenciados e didática prática",
@@ -236,19 +238,19 @@
           tag: "Categoria A",
           titulo: "Primeira Habilitação Moto",
           descricao: "Aulas práticas em pista exclusiva com motos novas e foco total em equilíbrio e prova.",
-          preco: "R$ 1.290"
+          preco: "Consulte"
         },
         {
           tag: "Categoria B",
           titulo: "Primeira Habilitação Carro",
           descricao: "Treinamento completo em percurso urbano e baliza para você dirigir com segurança.",
-          preco: "R$ 1.890"
+          preco: "Consulte"
         },
         {
           tag: "Categoria AB",
           titulo: "Combo Carro + Moto",
           descricao: "Faça as duas categorias juntas com desconto especial e conclua o processo mais rápido.",
-          preco: "R$ 2.690"
+          preco: "Consulte"
         },
         {
           tag: "Serviços",
@@ -302,7 +304,7 @@
       </div>
 
       <aside class="hero-card">
-        <h3>Por que escolher a nossa autoescola?</h3>
+        <h3>Por que escolher a Tecnitran?</h3>
         <ul class="hero-lista" id="hero-destaques"></ul>
       </aside>
     </div>
@@ -312,7 +314,7 @@
     <div class="container">
       <div class="titulo-secao">
         <h2>Categorias e Serviços</h2>
-        <p>Escolha a opção ideal para conquistar sua CNH.</p>
+        <p>Escolha a opção ideal para conquistar sua CNH em Goiânia.</p>
       </div>
       <div class="grid-cards" id="lista-servicos"></div>
     </div>
@@ -386,7 +388,7 @@
 
     const listaServicos = document.getElementById("lista-servicos");
     CONFIG_SITE.servicos.forEach(servico => {
-      const linkWhats = `https://wa.me/${CONFIG_SITE.whatsappNumero}?text=${encodeURIComponent(`Olá! Tenho interesse em: ${servico.titulo}`)}`;
+      const linkWhats = `https://wa.me/${CONFIG_SITE.whatsappNumero}?text=${encodeURIComponent(`Olá! Tenho interesse em: ${servico.titulo} na Auto Escola Tecnitran.`)}`;
       listaServicos.innerHTML += `
         <article class="card">
           <div>
@@ -425,7 +427,7 @@
       const nome = document.getElementById("campo-nome").value.trim();
       const servico = document.getElementById("campo-servico").value;
       const msg = document.getElementById("campo-msg").value.trim();
-      const texto = `Olá! Meu nome é ${nome}. Tenho interesse em: ${servico}. ${msg ? "Mensagem: " + msg : ""}`;
+      const texto = `Olá! Meu nome é ${nome}. Tenho interesse em: ${servico} na Auto Escola Tecnitran. ${msg ? "Mensagem: " + msg : ""}`;
       window.open(`https://wa.me/${CONFIG_SITE.whatsappNumero}?text=${encodeURIComponent(texto)}`, "_blank");
     });
   </script>
