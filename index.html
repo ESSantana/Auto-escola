@@ -6,12 +6,10 @@
   <title>Auto Escola Tecnitran | Goiânia - GO</title>
   <meta name="description" content="Centro de Formação de Condutores Tecnitran em Goiânia - GO. Primeira habilitação, adição, renovação e aulas práticas." />
 
-  <!-- Prévia ao compartilhar o link no WhatsApp / Instagram -->
   <meta property="og:title" content="CFC Tecnitran | Goiânia - GO" />
   <meta property="og:description" content="Primeira habilitação categorias A, B, AB, adição e renovação em Goiânia." />
   <meta property="og:type" content="website" />
 
-  <!-- Favicon em formato de placa de advertência com o T da Tecnitran -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='18' y='18' width='64' height='64' rx='6' transform='rotate(45 50 50)' fill='%23f2b705' stroke='%231c1f24' stroke-width='6'/><text x='50%' y='62%' font-size='44' text-anchor='middle' fill='%231c1f24' font-family='Arial' font-weight='bold'>T</text></svg>" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,10 +41,7 @@
       line-height: 1.55;
     }
 
-    .container {
-      width: min(1080px, 92%);
-      margin: 0 auto;
-    }
+    .container { width: min(1080px, 92%); margin: 0 auto; }
 
     .faixa-semaforo {
       height: 4px;
@@ -86,10 +81,7 @@
       opacity: 0.9;
     }
 
-    header {
-      background: var(--azul);
-      border-bottom: 3px solid var(--amarelo);
-    }
+    header { background: var(--azul); border-bottom: 3px solid var(--amarelo); }
 
     .topo {
       display: flex;
@@ -100,50 +92,14 @@
       flex-wrap: wrap;
     }
 
-    .marca {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: #fff;
-    }
+    .marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+    .marca img { height: 44px; width: auto; display: block; border-radius: 3px; }
+    .marca-texto strong { display: block; font-size: 1.15rem; letter-spacing: 0.03em; line-height: 1.1; }
+    .marca-texto span { font-size: 0.78rem; color: #d1d5db; }
 
-    .marca img {
-      height: 44px;
-      width: auto;
-      display: block;
-      border-radius: 3px;
-    }
-
-    .marca-texto strong {
-      display: block;
-      font-size: 1.15rem;
-      letter-spacing: 0.03em;
-      line-height: 1.1;
-    }
-
-    .marca-texto span {
-      font-size: 0.78rem;
-      color: #d1d5db;
-    }
-
-    .menu {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .menu a {
-      color: #e5e7eb;
-      text-decoration: none;
-      font-size: 0.92rem;
-      font-weight: 600;
-    }
-
-    .menu a:hover {
-      color: var(--amarelo);
-    }
+    .menu { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .menu a { color: #e5e7eb; text-decoration: none; font-size: 0.92rem; font-weight: 600; }
+    .menu a:hover { color: var(--amarelo); }
 
     .menu a.link-missao-destaque {
       background: var(--amarelo);
@@ -151,11 +107,6 @@
       padding: 6px 12px;
       border-radius: 4px;
       font-weight: 800;
-    }
-
-    .menu a.link-missao-destaque:hover {
-      background: var(--amarelo-hover);
-      color: var(--asfalto);
     }
 
     .btn-insta-topo {
@@ -170,23 +121,8 @@
       text-decoration: none !important;
     }
 
-    .btn-insta-topo:hover {
-      border-color: var(--amarelo);
-      color: var(--amarelo) !important;
-    }
-
-    .abertura {
-      background: var(--asfalto);
-      color: #fff;
-      padding: 56px 0;
-    }
-
-    .abertura-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 32px;
-      align-items: center;
-    }
+    .abertura { background: var(--asfalto); color: #fff; padding: 56px 0; }
+    .abertura-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 32px; align-items: center; }
 
     .placa-aviso {
       display: inline-flex;
@@ -205,262 +141,64 @@
       margin-bottom: 18px;
     }
 
-    .lema-capa {
-      color: var(--amarelo);
-      font-size: clamp(1.05rem, 2vw, 1.3rem);
-      font-weight: 800;
-      margin-bottom: 10px;
-      letter-spacing: 0.01em;
-    }
+    .lema-capa { color: var(--amarelo); font-size: clamp(1.05rem, 2vw, 1.3rem); font-weight: 800; margin-bottom: 10px; }
+    .abertura h1 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); line-height: 1.2; margin-bottom: 14px; font-weight: 700; }
+    .abertura p { color: #d1d5db; font-size: 1rem; margin-bottom: 24px; max-width: 560px; }
 
-    .abertura h1 {
-      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-      line-height: 1.2;
-      margin-bottom: 14px;
-      font-weight: 700;
-    }
-
-    .abertura p {
-      color: #d1d5db;
-      font-size: 1rem;
-      margin-bottom: 24px;
-      max-width: 560px;
-    }
-
-    .acoes {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 20px;
-      border-radius: 4px;
-      font-size: 0.92rem;
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-      border: none;
-      text-align: center;
-    }
-
+    .acoes { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 11px 20px; border-radius: 4px; font-size: 0.92rem; font-weight: 700; text-decoration: none; cursor: pointer; border: none; text-align: center; }
     .btn-amarelo { background: var(--amarelo); color: var(--asfalto); }
     .btn-amarelo:hover { background: var(--amarelo-hover); }
-
     .btn-verde { background: var(--verde); color: #fff; }
     .btn-verde:hover { background: #187539; }
+    .btn-insta { background: var(--azul); color: #fff; display: inline-flex; align-items: center; gap: 8px; }
 
-    .btn-insta {
-      background: var(--azul);
-      color: #fff;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .btn-insta:hover { background: #0f2033; }
-
-    .caixa-logo {
-      background: var(--azul);
-      border: 2px solid var(--amarelo);
-      padding: 18px;
-      border-radius: 4px;
-      text-align: center;
-    }
-
-    .caixa-logo img {
-      max-width: 100%;
-      max-height: 220px;
-      height: auto;
-      display: block;
-      margin: 0 auto;
-    }
+    .caixa-logo { background: var(--azul); border: 2px solid var(--amarelo); padding: 18px; border-radius: 4px; text-align: center; }
+    .caixa-logo img { max-width: 100%; max-height: 220px; height: auto; display: block; margin: 0 auto; }
 
     section { padding: 52px 0; }
-
-    .secao-branca {
-      background: var(--branco);
-      border-top: 1px solid var(--borda);
-      border-bottom: 1px solid var(--borda);
-    }
-
-    .cabecalho-secao {
-      margin-bottom: 28px;
-      border-left: 5px solid var(--amarelo);
-      padding-left: 14px;
-    }
-
+    .secao-branca { background: var(--branco); border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); }
+    .cabecalho-secao { margin-bottom: 28px; border-left: 5px solid var(--amarelo); padding-left: 14px; }
     .cabecalho-secao h2 { font-size: 1.55rem; color: var(--azul); }
     .cabecalho-secao p { color: var(--texto-suave); font-size: 0.95rem; }
 
-    .grade-servicos {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 18px;
-    }
-
-    .cartao-servico {
-      background: var(--branco);
-      border: 1px solid var(--borda);
-      border-top: 4px solid var(--asfalto);
-      border-radius: 4px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .topo-card {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 10px;
-    }
-
-    .categoria-label {
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      background: var(--amarelo);
-      color: var(--asfalto);
-      padding: 3px 8px;
-      border-radius: 2px;
-      display: inline-block;
-    }
-
-    .icone-transito {
-      width: 34px;
-      height: 34px;
-      background: var(--fundo);
-      border: 1px solid var(--borda);
-      border-radius: 4px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--azul);
-    }
-
+    .grade-servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .cartao-servico { background: var(--branco); border: 1px solid var(--borda); border-top: 4px solid var(--asfalto); border-radius: 4px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+    .topo-card { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .categoria-label { font-size: 0.78rem; font-weight: 800; text-transform: uppercase; background: var(--amarelo); color: var(--asfalto); padding: 3px 8px; border-radius: 2px; display: inline-block; }
+    .icone-transito { width: 34px; height: 34px; background: var(--fundo); border: 1px solid var(--borda); border-radius: 4px; display: flex; align-items: center; justify-content: center; color: var(--azul); }
     .cartao-servico h3 { font-size: 1.12rem; color: var(--texto); margin-bottom: 8px; }
     .cartao-servico p { color: var(--texto-suave); font-size: 0.92rem; margin-bottom: 16px; }
     .valor { font-size: 1.12rem; font-weight: 700; color: var(--azul); margin-bottom: 12px; }
 
-    /* Banner intermediário Nossa Missão */
-    .banner-missao {
-      background: var(--azul);
-      color: #fff;
-      border-top: 3px solid var(--amarelo);
-      border-bottom: 3px solid var(--amarelo);
-      padding: 38px 0;
-    }
+    .banner-missao { background: var(--azul); color: #fff; border-top: 3px solid var(--amarelo); border-bottom: 3px solid var(--amarelo); padding: 38px 0; }
+    .banner-missao-grid { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .banner-missao h2 { font-size: clamp(1.45rem, 2.6vw, 2rem); color: var(--amarelo); margin-bottom: 6px; }
+    .banner-missao p { color: #e5e7eb; font-size: 1rem; }
 
-    .banner-missao-grid {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      flex-wrap: wrap;
-    }
-
-    .banner-missao h2 {
-      font-size: clamp(1.45rem, 2.6vw, 2rem);
-      color: var(--amarelo);
-      margin-bottom: 6px;
-    }
-
-    .banner-missao p {
-      color: #e5e7eb;
-      font-size: 1rem;
-    }
-
-    .grade-fotos {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-    }
-
-    .foto-item {
-      border: 1px solid var(--borda);
-      background: var(--branco);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-
-    .foto-box {
-      width: 100%;
-      height: 210px;
-      background: #e5e7eb;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #6b7280;
-      font-size: 0.85rem;
-      text-align: center;
-      padding: 12px;
-    }
-
+    .grade-fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .foto-item { border: 1px solid var(--borda); background: var(--branco); border-radius: 4px; overflow: hidden; }
+    .foto-box { width: 100%; height: 210px; background: #e5e7eb; display: flex; align-items: center; justify-content: center; color: #6b7280; font-size: 0.85rem; text-align: center; padding: 12px; }
     .foto-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .foto-legenda { padding: 10px 14px; font-size: 0.88rem; color: var(--texto); border-top: 2px solid var(--amarelo); }
 
-    .foto-legenda {
-      padding: 10px 14px;
-      font-size: 0.88rem;
-      color: var(--texto);
-      border-top: 2px solid var(--amarelo);
-    }
-
-    .grade-contato {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-    }
-
-    .bloco-contato {
-      background: var(--branco);
-      border: 1px solid var(--borda);
-      border-top: 4px solid var(--azul);
-      border-radius: 4px;
-      padding: 24px;
-    }
-
-    .semaforo-mini {
-      display: inline-flex;
-      gap: 6px;
-      background: var(--asfalto);
-      padding: 5px 8px;
-      border-radius: 12px;
-      margin-bottom: 16px;
-    }
-
+    .grade-contato { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .bloco-contato { background: var(--branco); border: 1px solid var(--borda); border-top: 4px solid var(--azul); border-radius: 4px; padding: 24px; }
+    .semaforo-mini { display: inline-flex; gap: 6px; background: var(--asfalto); padding: 5px 8px; border-radius: 12px; margin-bottom: 16px; }
     .luz { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
     .luz.r { background: var(--vermelho); }
     .luz.y { background: var(--amarelo); }
     .luz.g { background: var(--verde); }
-
     .dado { margin-bottom: 14px; font-size: 0.94rem; }
     .dado strong { display: block; color: var(--azul); }
-
     .redes { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
 
     form { display: grid; gap: 12px; }
     label { font-size: 0.85rem; font-weight: 600; color: var(--texto); display: block; margin-bottom: 4px; }
-
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 4px;
-      font-family: inherit;
-      font-size: 0.92rem;
-    }
-
+    input, select, textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 4px; font-family: inherit; font-size: 0.92rem; }
     input:focus, select:focus, textarea:focus { outline: none; border-color: var(--asfalto); }
 
-    footer {
-      background: var(--asfalto);
-      color: #d1d5db;
-      padding: 22px 0;
-      font-size: 0.86rem;
-      text-align: center;
-    }
+    footer { background: var(--asfalto); color: #d1d5db; padding: 22px 0; font-size: 0.86rem; text-align: center; }
 
     .whats-fixo {
       position: fixed;
@@ -478,23 +216,14 @@
     }
 
     @media (max-width: 780px) {
-      body {
-        padding-bottom: 84px;
-      }
-
-      #servicos {
-        padding-bottom: 84px;
-      }
-
+      body { padding-bottom: 88px; }
+      #servicos { padding-bottom: 88px; }
       .abertura-grid, .grade-contato { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <!-- ==================================================
-       CONFIGURAÇÃO DO SITE (EDITE APENAS ESTE BLOCO)
-       ================================================== -->
   <script>
     const CONFIG_SITE = {
       nome: "Auto Escola Tecnitran",
@@ -504,23 +233,15 @@
       lemaCapa: "Nossa missão é realizar sonhos.",
       tituloPrincipal: "Primeira habilitação e serviços de CNH em Goiânia",
       textoPrincipal: "Aulas práticas com instrutores credenciados, veículos equipados e acompanhamento em todas as etapas do processo junto ao Detran.",
-
-      // LOGO EDITÁVEL
       logo: "autoescola.jpeg",
-
-      // PALETA
       corAzul: "#162d47",
       corAmarelo: "#f2b705",
-
-      // CONTATO E INSTAGRAM
       whatsappNumero: "5562984191149",
       telefoneTexto: "(62) 98419-1149",
       endereco: "Goiânia - GO (informe rua, número e setor)",
       horario: "Segunda a sexta: 08h às 18h | Sábado: 08h às 12h",
       instagram: "@cfc_tecnitran",
       instagramUrl: "https://instagram.com/cfc_tecnitran",
-
-      // PROMPTS DE MENSAGEM PARA CADA INTERAÇÃO NO WHATSAPP
       promptsWhats: {
         heroMatricula: "Olá, Auto Escola Tecnitran! Quero iniciar minha matrícula para CNH em Goiânia. Podem me passar os documentos necessários e condições de pagamento?",
         botaoFlutuante: "Olá, Auto Escola Tecnitran! Vim pelo site e gostaria de tirar uma dúvida sobre habilitação e horários de aula.",
@@ -528,48 +249,16 @@
         servicoPadrao: "Olá, Auto Escola Tecnitran! Quero saber valores, parcelamento e prazos para {servico}.",
         formulario: "Olá, Auto Escola Tecnitran! Meu nome é {nome}. Quero atendimento para: {servico}.{mensagem}"
       },
-
-      // IMAGENS EDITÁVEIS
       imagens: [
         { arquivo: "fachada.jpg", legenda: "Nossa unidade em Goiânia" },
         { arquivo: "frota.jpg", legenda: "Veículos usados nas aulas práticas" },
         { arquivo: "sala.jpg", legenda: "Sala de aula teórica" }
       ],
-
-      // CATEGORIAS E SERVIÇOS
       servicos: [
-        {
-          categoria: "Categoria A",
-          icone: "moto",
-          titulo: "Habilitação Moto",
-          descricao: "Aulas práticas de moto com foco no percurso e nos exames do Detran.",
-          preco: "Consulte valores",
-          promptWhats: "Olá, Auto Escola Tecnitran! Tenho interesse na Categoria A (Moto). Quero saber valor total, parcelamento e como funciona a pista."
-        },
-        {
-          categoria: "Categoria B",
-          icone: "carro",
-          titulo: "Habilitação Carro",
-          descricao: "Treinamento urbano e baliza com acompanhamento passo a passo.",
-          preco: "Consulte valores",
-          promptWhats: "Olá, Auto Escola Tecnitran! Tenho interesse na Categoria B (Carro). Quero saber valor, formas de pagamento e horários disponíveis."
-        },
-        {
-          categoria: "Categoria AB",
-          icone: "combo",
-          titulo: "Carro + Moto",
-          descricao: "Faça as duas categorias no mesmo processo com condição facilitada.",
-          preco: "Consulte valores",
-          promptWhats: "Olá, Auto Escola Tecnitran! Quero orçamento do combo Categoria AB (Carro + Moto), desconto à vista/parcelado e prazo médio."
-        },
-        {
-          categoria: "Outros serviços",
-          icone: "placa",
-          titulo: "Adição e Renovação",
-          descricao: "Adição de categoria, renovação de CNH e aulas extras para habilitados.",
-          preco: "Consulte valores",
-          promptWhats: "Olá, Auto Escola Tecnitran! Preciso de atendimento para adição de categoria, renovação de CNH ou aulas extras."
-        }
+        { categoria: "Categoria A", icone: "moto", titulo: "Habilitação Moto", descricao: "Aulas práticas de moto com foco no percurso e nos exames do Detran.", preco: "Consulte valores", promptWhats: "Olá, Auto Escola Tecnitran! Tenho interesse na Categoria A (Moto). Quero saber valor total, parcelamento e como funciona a pista." },
+        { categoria: "Categoria B", icone: "carro", titulo: "Habilitação Carro", descricao: "Treinamento urbano e baliza com acompanhamento passo a passo.", preco: "Consulte valores", promptWhats: "Olá, Auto Escola Tecnitran! Tenho interesse na Categoria B (Carro). Quero saber valor, formas de pagamento e horários disponíveis." },
+        { categoria: "Categoria AB", icone: "combo", titulo: "Carro + Moto", descricao: "Faça as duas categorias no mesmo processo com condição facilitada.", preco: "Consulte valores", promptWhats: "Olá, Auto Escola Tecnitran! Quero orçamento do combo Categoria AB (Carro + Moto), desconto à vista/parcelado e prazo médio." },
+        { categoria: "Outros serviços", icone: "placa", titulo: "Adição e Renovação", descricao: "Adição de categoria, renovação de CNH e aulas extras para habilitados.", preco: "Consulte valores", promptWhats: "Olá, Auto Escola Tecnitran! Preciso de atendimento para adição de categoria, renovação de CNH ou aulas extras." }
       ]
     };
   </script>
@@ -589,13 +278,10 @@
       <nav class="menu">
         <a href="#inicio">Início</a>
         <a href="#servicos">Categorias</a>
-        <a href="/nossa-missao" class="link-missao-destaque">Nossa Missão</a>
+        <a href="./nossa-missao" class="link-missao-destaque">Nossa Missão</a>
         <a href="#estrutura">Estrutura</a>
         <a href="#contato">Contato</a>
-        <a id="link-insta-topo" class="btn-insta-topo" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          Instagram
-        </a>
+        <a id="link-insta-topo" class="btn-insta-topo" target="_blank" rel="noopener">Instagram</a>
       </nav>
     </div>
   </header>
@@ -637,7 +323,7 @@
         <h2>Sua conquista, nossa missão.</h2>
         <p>Mais do que formar condutores, ajudamos a realizar conquistas.</p>
       </div>
-      <a href="/nossa-missao" class="btn btn-amarelo">Conheça nossa história</a>
+      <a href="./nossa-missao" class="btn btn-amarelo">Conheça nossa história</a>
     </div>
   </aside>
 
@@ -661,11 +347,8 @@
       <div class="grade-contato">
         <div class="bloco-contato">
           <div class="semaforo-mini" aria-hidden="true">
-            <span class="luz r"></span>
-            <span class="luz y"></span>
-            <span class="luz g"></span>
+            <span class="luz r"></span><span class="luz y"></span><span class="luz g"></span>
           </div>
-
           <div class="dado"><strong>Endereço</strong><span id="info-endereco"></span></div>
           <div class="dado"><strong>Telefone / WhatsApp</strong><span id="info-telefone"></span></div>
           <div class="dado"><strong>Horário de atendimento</strong><span id="info-horario"></span></div>
@@ -673,10 +356,7 @@
 
           <div class="redes">
             <a id="btn-whats-contato" class="btn btn-verde" target="_blank" rel="noopener">Abrir WhatsApp</a>
-            <a id="btn-insta-contato" class="btn btn-insta" target="_blank" rel="noopener">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-              Seguir no Instagram
-            </a>
+            <a id="btn-insta-contato" class="btn btn-insta" target="_blank" rel="noopener">Seguir no Instagram</a>
           </div>
         </div>
 
@@ -710,9 +390,7 @@
   <div class="faixa-pedestre" aria-hidden="true"></div>
 
   <footer>
-    <div class="container">
-      <p id="rodape"></p>
-    </div>
+    <div class="container"><p id="rodape"></p></div>
   </footer>
 
   <a id="whats-fixo" class="whats-fixo" target="_blank" rel="noopener">WhatsApp</a>
@@ -722,9 +400,7 @@
     document.documentElement.style.setProperty("--amarelo", CONFIG_SITE.corAmarelo);
     document.title = `${CONFIG_SITE.nome} | ${CONFIG_SITE.cidade}`;
 
-    function montarLinkWhats(mensagem) {
-      return `https://wa.me/${CONFIG_SITE.whatsappNumero}?text=${encodeURIComponent(mensagem)}`;
-    }
+    const montarLinkWhats = (mensagem) => `https://wa.me/${CONFIG_SITE.whatsappNumero}?text=${encodeURIComponent(mensagem)}`;
 
     const ICONES = {
       moto: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h3l2 5"/><path d="M5.5 17.5L10 10h5l2.5 7.5"/><path d="M9 10L7 7"/></svg>`,
@@ -793,12 +469,10 @@
       const nome = document.getElementById("nome").value.trim();
       const servico = document.getElementById("servico").value;
       const msg = document.getElementById("mensagem").value.trim();
-
       const texto = CONFIG_SITE.promptsWhats.formulario
         .replace("{nome}", nome)
         .replace("{servico}", servico)
         .replace("{mensagem}", msg ? ` Observação: ${msg}` : "");
-
       window.open(montarLinkWhats(texto), "_blank");
     });
   </script>
