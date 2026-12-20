@@ -585,7 +585,7 @@
         <h1 id="titulo-principal"></h1>
         <p id="texto-principal"></p>
         <div class="acoes">
-          <a id="btn-matricula-hero" class="btn btn-amarelo" target="_blank" rel="noopener">Solicitar matrícula</a>
+          <a id="btn-matricula-hero" class="btn btn-amarelo" href="#">Solicitar matrícula</a>
           <a href="#servicos" class="btn btn-verde">Ver categorias</a>
         </div>
       </div>
@@ -665,7 +665,7 @@
           <div class="dado"><strong>Instagram</strong><span id="info-instagram"></span></div>
 
           <div class="redes">
-            <a id="btn-whats-contato" class="btn btn-verde" target="_blank" rel="noopener">Abrir WhatsApp</a>
+            <a id="btn-whats-contato" class="btn btn-verde" href="#">Abrir WhatsApp</a>
             <a id="btn-insta-contato" class="btn btn-insta" target="_blank" rel="noopener">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
               Seguir no Instagram
@@ -708,15 +708,43 @@
     </div>
   </footer>
 
-  <a id="whats-fixo" class="whats-fixo" target="_blank" rel="noopener">WhatsApp</a>
+  <a id="whats-fixo" class="whats-fixo" href="#">WhatsApp</a>
 
   <script>
     document.documentElement.style.setProperty("--azul", CONFIG_SITE.corAzul);
     document.documentElement.style.setProperty("--amarelo", CONFIG_SITE.corAmarelo);
     document.title = `${CONFIG_SITE.nome} | ${CONFIG_SITE.cidade}`;
 
-    function montarLinkWhats(mensagem) {
-      return `https://wa.me/${CONFIG_SITE.whatsappNumero}?text=${encodeURIComponent(mensagem)}`;
+    function montarLinkWhatsApi(mensagem) {
+      return `https://api.whatsapp.com/send?phone=${CONFIG_SITE.whatsappNumero}&text=${encodeURIComponent(mensagem)}`;
+    }
+
+    function abrirWhatsApp(mensagem) {
+      const textoCodificado = encodeURIComponent(mensagem);
+      const urlApp = `whatsapp://send?phone=${CONFIG_SITE.whatsappNumero}&text=${textoCodificado}`;
+      const urlApi = montarLinkWhatsApi(mensagem);
+      const ehCelular = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+
+      if (ehCelular) {
+        const inicio = Date.now();
+        window.location.href = urlApp;
+        setTimeout(() => {
+          if (Date.now() - inicio < 1800) {
+            window.location.href = urlApi;
+          }
+        }, 900);
+      } else {
+        window.open(urlApi, "_blank", "noopener");
+      }
+    }
+
+    function vincularBotaoWhats(id, mensagem) {
+      const el = document.getElementById(id);
+      el.href = montarLinkWhatsApi(mensagem);
+      el.addEventListener("click", function (e) {
+        e.preventDefault();
+        abrirWhatsApp(mensagem);
+      });
     }
 
     const ICONES = {
@@ -734,12 +762,12 @@
     document.getElementById("titulo-principal").textContent = CONFIG_SITE.tituloPrincipal;
     document.getElementById("texto-principal").textContent = CONFIG_SITE.textoPrincipal;
 
-    document.getElementById("btn-matricula-hero").href = montarLinkWhats(CONFIG_SITE.promptsWhats.heroMatricula);
-    document.getElementById("btn-whats-contato").href = montarLinkWhats(CONFIG_SITE.promptsWhats.contatoDireto);
-    document.getElementById("whats-fixo").href = montarLinkWhats(CONFIG_SITE.promptsWhats.botaoFlutuante);
+    vincularBotaoWhats("btn-matricula-hero", CONFIG_SITE.promptsWhats.heroMatricula);
+    vincularBotaoWhats("btn-whats-contato", CONFIG_SITE.promptsWhats.contatoDireto);
+    vincularBotaoWhats("whats-fixo", CONFIG_SITE.promptsWhats.botaoFlutuante);
 
     const listaServicos = document.getElementById("lista-servicos");
-    CONFIG_SITE.servicos.forEach(item => {
+    CONFIG_SITE.servicos.forEach((item, index) => {
       const mensagem = item.promptWhats || CONFIG_SITE.promptsWhats.servicoPadrao.replace("{servico}", item.titulo);
       listaServicos.innerHTML += `
         <article class="cartao-servico">
@@ -753,10 +781,15 @@
           </div>
           <div>
             <div class="valor">${item.preco}</div>
-            <a href="${montarLinkWhats(mensagem)}" target="_blank" rel="noopener" class="btn btn-amarelo" style="width:100%;">Consultar no WhatsApp</a>
+            <a id="btn-servico-${index}" href="${montarLinkWhatsApi(mensagem)}" class="btn btn-amarelo" style="width:100%;">Consultar no WhatsApp</a>
           </div>
         </article>
       `;
+    });
+
+    CONFIG_SITE.servicos.forEach((item, index) => {
+      const mensagem = item.promptWhats || CONFIG_SITE.promptsWhats.servicoPadrao.replace("{servico}", item.titulo);
+      vincularBotaoWhats(`btn-servico-${index}`, mensagem);
     });
 
     const listaFotos = document.getElementById("lista-fotos");
@@ -791,7 +824,7 @@
         .replace("{servico}", servico)
         .replace("{mensagem}", msg ? ` Observação: ${msg}` : "");
 
-      window.open(montarLinkWhats(texto), "_blank");
+      abrirWhatsApp(texto);
     });
   </script>
 </body>
