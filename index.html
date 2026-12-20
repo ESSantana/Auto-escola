@@ -33,7 +33,7 @@
       --vermelho: #dc2626;
     }
 
-- { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
 
     body {
@@ -287,12 +287,18 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      min-width: 0;
+    }
+
+    .cartao-servico > div {
+      min-width: 0;
     }
 
     .topo-card {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
       margin-bottom: 10px;
     }
 
@@ -310,6 +316,7 @@
     .icone-transito {
       width: 34px;
       height: 34px;
+      flex-shrink: 0;
       background: var(--fundo);
       border: 1px solid var(--borda);
       border-radius: 4px;
@@ -321,7 +328,14 @@
 
     .cartao-servico h3 { font-size: 1.12rem; color: var(--texto); margin-bottom: 8px; }
     .cartao-servico p { color: var(--texto-suave); font-size: 0.92rem; margin-bottom: 16px; }
+
+    .rodape-card {
+      margin-top: auto;
+      padding-top: 8px;
+    }
+
     .valor { font-size: 1.12rem; font-weight: 700; color: var(--azul); margin-bottom: 12px; }
+    .btn-card { width: 100%; display: block; }
 
     /* História e Missão */
     .historia-box {
@@ -405,6 +419,7 @@
       border-top: 4px solid var(--azul);
       border-radius: 4px;
       padding: 24px;
+      min-width: 0;
     }
 
     .semaforo-mini {
@@ -751,9 +766,9 @@
             <h3>${item.titulo}</h3>
             <p>${item.descricao}</p>
           </div>
-          <div>
+          <div class="rodape-card">
             <div class="valor">${item.preco}</div>
-            <a href="${montarLinkWhats(mensagem)}" target="_blank" rel="noopener" class="btn btn-amarelo" style="width:100%;">Consultar no WhatsApp</a>
+            <a href="${montarLinkWhats(mensagem)}" target="_blank" rel="noopener" class="btn btn-amarelo btn-card">Consultar no WhatsApp</a>
           </div>
         </article>
       `;
